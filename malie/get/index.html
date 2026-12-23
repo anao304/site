@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="t-malie">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mālie: Drink Less Alcohol</title>
+<meta name="description" content="Drink less, take a break or quit. 7-day free trial.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5efe6">
+<script>
+(function(){
+  var ios="https://apps.apple.com/app/id6844030292", android="https://play.google.com/store/apps/details?id=com.risinglabs.malie&referrer=utm_source%3Dshorts%26utm_medium%3Dbio";
+  var ua=navigator.userAgent||"";
+  if(/android/i.test(ua)) location.replace(android);
+  else if(/iphone|ipad|ipod/i.test(ua)||(/macintosh/i.test(ua)&&navigator.maxTouchPoints>1)) location.replace(ios);
+})();
+</script>
+<link rel="icon" type="image/png" href="/assets/img/malie-icon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/malie-icon-180.png">
+<link rel="stylesheet" href="/assets/style.css?v=c904c245">
+<style>
+.get{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 24px 170px;background:var(--malie-waves) center bottom 24px/600px 110px repeat-x}
+.get img{width:112px;height:112px;border-radius:26px}
+.get h1{font-size:clamp(2.3rem,10vw,3.6rem);margin-top:1.6rem}
+.get p{margin-top:.9rem}
+.get .btn{justify-content:center;width:min(100%,340px);padding:17px 26px}
+.get .actions{flex-direction:column;align-items:center;width:100%}
+</style>
+</head>
+<body>
+<main class="get">
+<img src="/assets/img/malie-icon-512.png" alt="Mālie" width="112" height="112">
+<h1 id="h">Drink less or quit.</h1>
+<p id="t">7-day free trial</p>
+<div class="actions">
+<a class="btn btn-dawn" id="a" href="https://apps.apple.com/app/id6844030292">Download on the App Store</a>
+<a class="btn btn-dawn" id="b" href="https://play.google.com/store/apps/details?id=com.risinglabs.malie&amp;referrer=utm_source%3Dshorts%26utm_medium%3Dbio">Get it on Google Play</a>
+</div>
+</main>
+<script>
+if(/^fr/i.test(navigator.language||"")){
+  document.documentElement.lang="fr";
+  var x={h:"Boire moins ou arrêter.",t:"7 jours d’essai gratuit",a:"Télécharger sur l’App Store",b:"Disponible sur Google Play"};
+  for(var k in x)document.getElementById(k).textContent=x[k];
+}
+</script>
+</body>
+</html>
